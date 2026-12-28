@@ -1,0 +1,159 @@
+{
+  "name": "Atul Mangla",
+  "headline": "AI Engineer | GenAI & Agentic Systems",
+  "originalFileName": "Atul_CV_sep(3).pdf",
+  "contact": {
+    "location": "Pune, India",
+    "email": "atulmangla210503@gmail.com",
+    "phone": "+91 8307387430",
+    "linkedin": "https://www.linkedin.com/in/atul-mangla210503/",
+    "github": "https://github.com/atul21mangla",
+    "leetcode": "https://leetcode.com/u/atul_mangla21/",
+    "portfolio": "https://atul21mangla.github.io/Portfolio/"
+  },
+  "summary": "Associate AI Engineer at PharmaACE, developing GenAI applications and Python backends for pharmaceutical analytics. My work spans designing multi-agent workflows that interpret business questions, route requests to specialized agents, and combine results from text-to-SQL and retrieval systems. I build asynchronous FastAPI services with structured data contracts and real-time streaming, and I’m exploring how MCP and A2A can support interoperability in production agent systems.",
+  "coreCompetencies": [
+    "Multi-Agent Orchestration",
+    "Query Decomposition",
+    "Agent Routing",
+    "Tool Calling",
+    "Structured Outputs",
+    "MCP & A2A",
+    "Text-to-SQL",
+    "SQL Validation",
+    "RAG",
+    "Semantic Retrieval",
+    "LLM Evaluation",
+    "Prompt Engineering",
+    "Context Optimization",
+    "Async APIs",
+    "Real-Time Streaming",
+    "Microservices Fundamentals",
+    "FastAPI Development",
+    "REST APIs"
+  ],
+  "technicalSkills": [
+    {
+      "category": "AI Frameworks & Technologies",
+      "items": ["LangChain", "LangGraph", "Agentic AI", "Multi-agent orchestration", "Tool calling", "Structured outputs", "RAG", "Embeddings", "Semantic search", "Text-to-SQL", "Prompt engineering", "LLM evaluation"]
+    },
+    {
+      "category": "Vector Databases & Search Tools",
+      "items": ["Pinecone (vector database)", "FAISS (vector search)", "Tavily", "Beautiful Soup"]
+    },
+    {
+      "category": "Backend Development",
+      "items": ["Python", "FastAPI", "REST APIs", "OpenAPI", "Pydantic", "SQLAlchemy", "asyncio", "SSE", "WebSockets"]
+    },
+    {
+      "category": "Programming Languages",
+      "items": ["Python", "C++", "Java", "SQL"]
+    },
+    {
+      "category": "Databases & Caching",
+      "items": ["PostgreSQL", "MySQL", "SQLite", "Redis"]
+    },
+    {
+      "category": "Cloud & Containers",
+      "items": ["Docker", "AWS fundamentals (EC2, S3, IAM)"]
+    },
+    {
+      "category": "Developer & AI Coding Tools",
+      "items": ["Git", "Claude Code", "OpenAI Codex"]
+    },
+    {
+      "category": "Currently Exploring",
+      "items": ["MCP", "Agent2Agent (A2A)", "API gateways", "Microservices design"]
+    }
+  ],
+  "domainKnowledge": [
+    "Pharma Drug Forecasting",
+    "Pharma Commercial Analytics",
+    "AI-Assisted Research"
+  ],
+  "experience": [
+    {
+      "id": "pharmaace-associate-ai-engineer",
+      "role": "Associate AI Engineer",
+      "company": "PharmaACE",
+      "location": "Pune, India",
+      "period": "Jul 2026 – Present",
+      "bullets": [
+        "Architected a unified FastAPI backend with strict Pydantic contracts to route natural-language analytics queries across pharma domains through a centralized API.",
+        "Designed a multi-agent pipeline for intent detection, sub-query decomposition, agent selection, and result stitching, reducing manual workflow effort by 60%+.",
+        "Integrated text-to-SQL and RAG into async workflows using asyncio and Server-Sent Events (SSE), improving query accuracy by 40%+ while streaming results in real time.",
+        "Wrote domain-specific system prompts and routing instructions to make agent selection and handoffs more consistent."
+      ]
+    },
+    {
+      "id": "pharmaace-ai-engineer-intern",
+      "role": "AI Engineer Intern",
+      "company": "PharmaACE",
+      "location": "Pune, India",
+      "period": "Jan 2026 – Jul 2026",
+      "bullets": [
+        "Built a WebSocket-based voice AI survey platform that supported 100+ complex questionnaire flows.",
+        "Integrated OpenAI Realtime and Gemini 3.1 Live with bidirectional audio streaming and async tool execution, achieving under 3 seconds of end-to-end latency.",
+        "Reduced session token usage by reconnecting Gemini between survey sections with its session resumption handle and passing prior answers and the current section schema as context."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "research-os",
+      "name": "ResearchOS",
+      "githubUrl": "https://github.com/atul21mangla/ResearchOS",
+      "role": "Multi-Agent Research Suite",
+      "description": "Built Search, Reader, Writer, and Critic agents for web research. An async FastAPI state machine streams progress over SSE, while Tavily, BeautifulSoup, and Pinecone support search, text extraction, and retrieval.",
+      "technologies": ["Python", "FastAPI", "LangChain", "Pinecone", "SSE", "Tavily", "BeautifulSoup"]
+    },
+    {
+      "id": "task-lingual",
+      "name": "Task Lingual",
+      "githubUrl": "https://github.com/atul21mangla/Task-Lingual",
+      "demoUrl": "https://atul21mangla-task-lingual-streamlit-app-clum3n.streamlit.app/",
+      "role": "Natural Language Todo Agent",
+      "description": "Built a conversational task manager that converts natural-language requests into CRUD operations through a multi-step LangChain tool workflow and Groq-hosted LLMs. The Streamlit chat and dashboard use SQLite for persistent task storage and respond in under 2 seconds.",
+      "technologies": ["Python", "LangChain", "Groq", "Streamlit", "SQLAlchemy", "SQLite"]
+    },
+    {
+      "id": "medical-documents-qa",
+      "name": "Medical Documents Q&A",
+      "githubUrl": "https://github.com/atul21mangla/RAG-Pipeline-Q-A",
+      "role": "Retrieval-Augmented Generation Pipeline",
+      "description": "Built a medical document Q&A system with NVIDIA embeddings, FAISS indexing, and top-k semantic retrieval. Llama 3.1 70B on NVIDIA NIM answers questions using relevant passages from the source documents.",
+      "technologies": ["Python", "LangChain", "NVIDIA NIM", "FAISS", "RAG", "Llama 3.1 70B"]
+    }
+  ],
+  "certifications": [
+    "Oracle Certified Professional – Oracle Cloud Database Services",
+    "HackerRank Problem Solving Certificate"
+  ],
+  "awards": [
+    "Solved 500+ coding problems across LeetCode, GeeksforGeeks, CodeChef, and HackerRank.",
+    "LeetCode rating of 1600+ and 3-star CodeChef rating."
+  ],
+  "education": [
+    {
+      "id": "vit-btech",
+      "degree": "B.Tech. in Computer Science and Engineering",
+      "institution": "Vellore Institute of Technology",
+      "period": "2022–2026",
+      "details": "CGPA 9.0/10 · Vellore, Tamil Nadu"
+    },
+    {
+      "id": "mvn-class-xii",
+      "degree": "Class XII",
+      "institution": "Modern Vidya Niketan, Sector 17",
+      "period": "2021",
+      "details": "93.2% · Faridabad, Haryana"
+    },
+    {
+      "id": "dps-class-x",
+      "degree": "Class X",
+      "institution": "Dharam Public School",
+      "period": "2019",
+      "details": "97% · Palwal, Haryana"
+    }
+  ]
+}
